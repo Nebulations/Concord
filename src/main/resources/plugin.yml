@@ -1,5 +1,5 @@
 name: Concord
-description: $description
+description: "Prevent player action until the user links their discord account to their Minecraft account."
 version: '${version}'
 
 main: me.nebu.concord.Concord
@@ -7,7 +7,7 @@ api-version: '1.21.11'
 load: POSTWORLD
 
 authors: [ Nebulations ]
-website: https://nebu.me
+website: https://github.com/Nebulations/Concord
 
 libraries:
   - net.dv8tion:JDA:6.8.0
