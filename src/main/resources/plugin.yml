@@ -1,0 +1,13 @@
+name: Concord
+description: $description
+version: '${version}'
+
+main: me.nebu.concord.Concord
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Nebulations ]
+website: https://nebu.me
+
+libraries:
+  - net.dv8tion:JDA:6.8.0

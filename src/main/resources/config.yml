@@ -1,0 +1,27 @@
+# Configuration file for Concord.
+# Visit https://github.com/Nebulations/Concord if you need help (wiki).
+
+# Configuration version. DO NOT EDIT THIS VALUE
+version: 1
+
+# Your discord bot's token.
+token: ''
+
+# If an unverified player should have their actions limited.
+prevent-user-action: true
+
+# A list of actions an unverified player cannot do.
+preventions:
+  - BLOCK_BREAK
+  - BLOCK_PLACE
+  - MOVEMENT
+
+# Rewards to be given if a player links their account
+rewards:
+  # The in-game rewards to be given, as console commands (No '/' needed)
+  # Use {PLAYER} for the player's name
+  in-game:
+    'give {PLAYER} cooked_beef 16'
+
+  # The role to give the player in discord.
+  role: ''
